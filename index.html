@@ -23,7 +23,9 @@ body::before {
   background: url('https://i.ibb.co/6yZQG6F/stars.png');
   opacity: 0.2;
   animation: moveStars 60s linear infinite;
+  pointer-events: none; /* 🔥 INI FIX NYA */
 }
+
 
 @keyframes moveStars {
   from {background-position: 0 0;}
@@ -70,7 +72,9 @@ input {
   background: linear-gradient(145deg, #1a0026, #0a0014);
   box-shadow: 0 0 10px rgba(166,77,255,0.4);
   transition: 0.3s;
+  cursor: pointer; /* 🔥 WAJIB */
 }
+
 
 .card:active {
   transform: scale(0.96);
@@ -131,6 +135,7 @@ input {
 </div>
 
 <!-- MODAL -->
+  <div class="card" onclick="openModal('${s.nama}','${s.umur}','${s.hobi}','${s.cita}')">
 <div id="modal" class="modal">
   <div class="modal-content">
     <div class="close" onclick="closeModal()">⬅ Back</div>
